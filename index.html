@@ -3,24 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spending Diary by AUSHAR</title>
-<meta name="description" content="Spending Diary: a simple daily expense tracker, budget planner and lend & borrow book for Android.">
+<title>AUSHAR · Spending Diary: Money Tracker</title>
+<meta name="description" content="Spending Diary by AUSHAR: a simple, private daily expense tracker, budget planner and lend &amp; borrow book for Android. Free, works offline, 20 languages.">
+<meta name="theme-color" content="#0F766E">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Spending Diary: Money Tracker by AUSHAR">
+<meta property="og:description" content="Track expenses, budgets and who owes whom. Free, private, works offline.">
+<meta property="og:image" content="https://ayushsharma777.github.io/assets/og-image.png">
+<meta property="og:url" content="https://ayushsharma777.github.io/">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; color: #1d2b2a; line-height: 1.6; }
-  h1 { color: #0f766e; margin-bottom: 0; }
-  .by { color: #5b6b6a; margin-top: 4px; }
-  a { color: #0f766e; }
-  li { margin: 6px 0; }
+  :root { --primary:#0F766E; --deep:#0B4F4A; --accent:#FACC15; --text:#0F172A; --muted:#64748B; --bg:#F3F6F8; --card:#fff; --border:#E2E8F0; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--text); background:var(--bg); line-height:1.6; }
+  a { color:var(--primary); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  header.top { background:#fff; border-bottom:1px solid var(--border); }
+  header.top .wrap { display:flex; align-items:center; gap:12px; height:64px; }
+  header.top img { width:36px; height:36px; border-radius:9px; }
+  header.top strong { letter-spacing:.12em; font-size:15px; }
+  .hero { background: linear-gradient(135deg,#0E8C80 0%,#0F766E 55%,#0B4F4A 100%); color:#fff; padding:64px 0 72px; }
+  .hero .wrap { display:flex; align-items:center; gap:40px; flex-wrap:wrap; }
+  .hero .icon { width:148px; height:148px; border-radius:34px; box-shadow:0 18px 40px rgba(5,46,43,.45); }
+  .hero .eyebrow { color:var(--accent); font-weight:700; letter-spacing:.14em; font-size:14px; margin:0; }
+  .hero h1 { font-size: clamp(32px, 5vw, 48px); line-height:1.1; margin:6px 0 10px; }
+  .hero p.lede { font-size:19px; margin:0 0 22px; opacity:.94; max-width:520px; }
+  .btn { display:inline-block; background:#fff; color:var(--deep); font-weight:700; text-decoration:none; padding:12px 22px; border-radius:999px; }
+  .pills { margin-top:16px; font-size:14px; opacity:.9; }
+  section { padding:56px 0 8px; }
+  h2 { font-size:26px; margin:0 0 20px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px; }
+  .card h3 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .privacy { background:#fff; border:1px solid var(--border); border-left:6px solid var(--primary); border-radius:16px; padding:22px 24px; }
+  footer { margin-top:56px; padding:28px 0 40px; border-top:1px solid var(--border); color:var(--muted); font-size:14px; }
+  footer .wrap { display:flex; flex-wrap:wrap; gap:8px 24px; justify-content:space-between; }
 </style>
 </head>
 <body>
-  <h1>Spending Diary</h1>
-  <p class="by">by AUSHAR</p>
-  <p>Spending Diary is a simple daily expense tracker, budget planner and lend &amp; borrow book for Android. Your entries stay on your phone, with optional private backup to your own Google Drive.</p>
-  <ul>
-    <li><a href="https://play.google.com/store/apps/details?id=com.aushar.spendingdiary">Spending Diary on Google Play</a></li>
-    <li><a href="https://sites.google.com/view/spending-diary-privacy-policy">Privacy policy</a></li>
-    <li>Contact: <a href="mailto:sharmaayush967@gmail.com">sharmaayush967@gmail.com</a></li>
-  </ul>
+<header class="top">
+  <div class="wrap">
+    <img src="assets/aushar-icon-192.png" alt="AUSHAR logo">
+    <strong>AUSHAR</strong>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <img class="icon" src="assets/spending-diary-icon-512.png" alt="Spending Diary app icon">
+    <div>
+      <p class="eyebrow">ANDROID APP</p>
+      <h1>Spending Diary: Money Tracker</h1>
+      <p class="lede">Track daily expenses, budgets and who owes whom, in 3 taps. Your entries stay on your phone.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.aushar.spendingdiary">Get it on Google Play</a>
+      <div class="pills">Free · Private · Works offline · 20 languages</div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section>
+    <h2>What you can do</h2>
+    <div class="grid">
+      <div class="card"><h3>Add in seconds</h3><p>Log an expense or income in 3 taps, even offline, with a built-in calculator.</p></div>
+      <div class="card"><h3>Budgets that help</h3><p>A monthly budget with a safe daily limit, charts and simple insights.</p></div>
+      <div class="card"><h3>Lend &amp; borrow</h3><p>See who owes you and whom you owe, split bills, and send polite WhatsApp reminders.</p></div>
+      <div class="card"><h3>Your language</h3><p>20 languages and 29 currencies, plus export to Excel (CSV).</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Private by design</h2>
+    <div class="privacy">
+      <p style="margin:0">Your entries are stored on your phone. If you sign in with Google, they are backed up to a private folder in <strong>your own</strong> Google Drive. We run no server and cannot see your data. Read the full <a href="https://sites.google.com/view/spending-diary-privacy-policy">privacy policy</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 AUSHAR · Jaipur, India</span>
+    <span><a href="https://sites.google.com/view/spending-diary-privacy-policy">Privacy policy</a> · <a href="mailto:sharmaayush967@gmail.com">sharmaayush967@gmail.com</a></span>
+  </div>
+</footer>
 </body>
 </html>

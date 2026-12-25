@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ayushsharma777.github.io/sitemap.xml
+Sitemap: https://ayushsharma777.github.io/bhor-panchang/sitemap.xml

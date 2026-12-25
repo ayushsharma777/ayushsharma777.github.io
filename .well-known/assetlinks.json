@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "com.aushar.photocleaner",
       "sha256_cert_fingerprints": [
-        "60:4F:CC:82:81:96:C4:CA:57:96:54:E1:46:78:3D:51:44:CA:51:D6:7F:B9:C9:C6:9A:F6:4D:6F:FD:55:DA:E9"
+        "60:4F:CC:82:81:96:C4:CA:57:96:54:E1:46:78:3D:51:44:CA:51:D6:7F:B9:C9:C6:9A:F6:4D:6F:FD:55:DA:E9",
+        "B7:59:71:FB:A5:E7:78:A7:0A:C5:F3:A9:61:2E:85:87:6B:55:F2:A4:92:60:66:24:E4:89:29:F1:3C:F1:1F:62"
       ]
     }
   }

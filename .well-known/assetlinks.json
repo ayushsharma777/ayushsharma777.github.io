@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aushar.photocleaner",
+      "sha256_cert_fingerprints": [
+        "60:4F:CC:82:81:96:C4:CA:57:96:54:E1:46:78:3D:51:44:CA:51:D6:7F:B9:C9:C6:9A:F6:4D:6F:FD:55:DA:E9"
+      ]
+    }
+  }
+]
